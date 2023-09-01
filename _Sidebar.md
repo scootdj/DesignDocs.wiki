@@ -1,3 +1,0 @@
-Larry 
-Gerry
-Scary
